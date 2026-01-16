@@ -1,0 +1,424 @@
+* {
+    margin: 0;
+}
+
+@mixin df($sp, $c, $pd, $g) {
+    display: flex;
+    justify-content: $sp;
+    align-items: $c;
+    padding: $pd;
+    gap: $g;
+
+
+}
+
+@mixin txt($fs, $c, $mt, $mb, $lh) {
+    font-size: $fs;
+    color: $c;
+    margin-top: $mt;
+    margin-bottom: $mb;
+    letter-spacing: 1px;
+    line-height: $lh;
+}
+
+@mixin btn($bc, $pd, $c, $fs, $b, $br) {
+    background-color: $bc;
+    padding: $pd;
+    color: $c;
+    font-size: $fs;
+    border: $b;
+    border-radius: $br;
+}
+
+header {
+    width: 80%;
+    margin: auto;
+    @include df(end, center, 0px 50px, 550px);
+    margin-top: 30px;
+
+    section {
+        gap: 20px;
+        display: flex;
+    }
+
+    p {
+        @include txt(20px, black, 0px, 50px, none)
+    }
+
+    button {
+        @include btn(#24ad70, 10px 20px, white, 20px, none, 50px);
+        align-self: center;
+        margin-bottom: 50px;
+    }
+}
+
+main {
+    width: 80%;
+    margin: auto;
+
+    .s1 {
+        width: 100%;
+        @include df(space-between, center, 0px 0px, 0px);
+
+        img {
+            width: 50%;
+            height: 100%;
+        }
+
+        background: linear-gradient(90deg, #e8e8e8 70%, white 30%);
+        padding-left: 70px;
+        height: 650px;
+        border-radius: 50px 0px 0px 0px;
+
+        .a1 {
+            width: 50%;
+
+            h1 {
+                @include txt(50px, black, 0px, 50px, none);
+            }
+
+            p {
+                @include txt(20px, gray, 0px, 50px, none);
+            }
+
+            button {
+                @include btn(#e8e8e8, 0px, black, 20px, none, 0px);
+            }
+        }
+    }
+
+    .sp {
+        display: flex;
+        justify-content: space-between;
+        width: 60%;
+        margin: auto;
+        border-radius: 50px;
+        box-shadow: -5px 5px 7px gray;
+        padding-left: 35px;
+        position: absolute;
+        background-color: white;
+        margin-left: 150px;
+        bottom: 100px;
+
+        .a1 {
+            @include df(center, center, 0px 0px, 10px);
+
+            .top {
+                @include df(space-between, start, 0px 0px, 10px);
+                padding-right: 20px;
+                border-right: 1px solid lightgray;
+
+                .into {
+                    .p1 {
+                        @include txt(16px, gray, 10px, 0px, none);
+                    }
+                }
+            }
+
+            .top1 {
+                @include df(space-between, start, 0px 0px, 10px);
+                padding-right: 20px;
+
+                .into {
+                    .p1 {
+                        @include txt(16px, gray, 10px, 0px, none);
+                    }
+                }
+            }
+        }
+
+        button {
+            @include btn(#24ad70, 0px 35px, white, 20px, none, 50px);
+            height: 100px;
+        }
+    }
+
+    .s2 {
+        width: 100%;
+
+        h2 {
+            @include txt(35px, black, 10px, 10px, none);
+            margin-top: 30px;
+            margin-bottom: 30px;
+        }
+
+        .p0 {
+            @include txt(18px, gray, 10px, 10px, none);
+            margin-bottom: 30px;
+        }
+
+        article {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            gap: 70px;
+
+            .top {
+                width: 35%;
+                background-color: #dddddd;
+                border-radius: 20px;
+
+                .p1,
+                .p2,
+                .into {
+                    margin-left: 20px;
+                    margin-right: 40px
+                }
+
+                .p3 {
+                    margin-right: 40px;
+                }
+
+                .p1 {
+                    @include txt(13px, #24ab70, 10px, 10px, none);
+                }
+
+                .p2 {
+                    @include txt(25px, black, 10px, 10px, none);
+                }
+
+                .pp3 {
+                    border-right: 1px solid lightgray;
+                    padding-right: 50px;
+                }
+
+                .into {
+                    display: flex;
+                    justify-content: space-between;
+                    width: 100%;
+                    align-items: center;
+
+                    .out {
+                        display: flex;
+                        gap: 10px;
+                    }
+
+                    .p3 {
+                        @include txt(13px, black, 10px, 10px, none);
+                    }
+                }
+            }
+        }
+    }
+
+    .s3 {
+        margin-top: 200px;
+        @include df(space-between, center, 0px 0px, 0px);
+        width: 100%;
+
+        .a1 {
+            width: 28%;
+
+            h2 {
+                @include txt(35px, black, 0px, 50px, none)
+            }
+
+            p {
+                @include txt(20px, gray, 0px, 50px, none)
+            }
+
+            button {
+                @include btn(#24ad70, 20px 30px, white, 20px, none, 50px);
+            }
+        }
+
+        .a2 {
+            display: grid;
+            gap: 20px;
+            width: 72%;
+            grid-template-columns: repeat(4, 25%);
+            grid-template-rows: repeat(2, 250px);
+        }
+
+        .top {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            border: 1px solid lightgray;
+            box-shadow: 5px 5px 7px gray;
+        }
+    }
+
+    .s4 {
+        @include df(space-between, center, 0px 0px, 0px);
+        margin-top: 100px;
+        width: 105%;
+        height: 491px;
+        background-color: #f4fbf8;
+        border-radius: 20px;
+
+        img {
+            height: 100%;
+        }
+
+        .a1 {
+            width: 40%;
+            padding: 50px;
+            padding-right: 100px;
+            padding-left: 0px;
+            align-items: start;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+
+            h2 {
+                @include txt(35px, black, 0px, 50px, none)
+            }
+
+            p {
+                @include txt(20px, gray, 0px, 50px, none)
+            }
+
+            p {
+                @include txt(20px, gray, 0px, 50px, none)
+            }
+
+            button {
+                @include btn(#24ad70, 20px 30px, white, 20px, none, 50px);
+            }
+        }
+    }
+
+    .s5 {
+        display: flex;
+        justify-content: space-between;
+        background-color: #f4fbf8;
+        margin-top: 100px;
+        border-radius: 20px;
+        margin-bottom: 100px;
+
+        .glav {
+            width: 63%;
+            margin: auto;
+            padding: 30px 60px;
+
+            .a1 {
+                display: flex;
+                justify-content: center;
+
+                .hp1 {
+                    @include txt(50px, #24ab70, 0px, 0px, none);
+                    align-self: flex-start;
+                }
+
+                .hp {
+                    @include txt(50px, #24ab70, 100px, 0px, none);
+                    align-self: flex-end;
+                }
+
+                p {
+                    @include txt(20px, gray, 0px, 0px, none);
+                    align-self: center;
+                }
+            }
+
+            .a2 {
+                h3 {
+                    @include txt(25px, black, 30px, 13px, none)
+                }
+
+                p {
+                    @include txt(20px, gray, 0px, 0px, none);
+                    align-self: center;
+                }
+            }
+        }
+    }
+
+    .s6 {
+        background-image: url(./map.png);
+        display: flex;
+        align-items: end;
+        height: 500px;
+        width: 100%;
+        margin: auto;
+        border-radius: 20px;
+        background-repeat: no-repeat;
+        background-size: 100%;
+        background-position: 50% 50%;
+        margin-top: 100px;
+        padding: 50px;
+
+        .a1 {
+            width: 100%;
+            padding: 30px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: white;
+
+            .top {
+                width: 50%;
+
+                h2 {
+                    @include txt(35px, black, 0px, 20px, none);
+                }
+
+                p {
+                    @include txt(20px, gray, 0px, 20px, none);
+                }
+            }
+
+            .top1 {
+                width: 50%;
+                align-self: flex-end;
+                display: flex;
+
+                .em {
+                    width: 200px;
+                    border-radius: 50px;
+                    border: none;
+                    background-color: #fafafa;
+                    padding: 20px 30px;
+                    padding-right: 150px;
+                    margin-left: 70px;
+                    font-size: 20px;
+                }
+
+                button {
+                    @include btn(#24ad70, 20px 30px, white, 20px, none, 50px);
+                    position: absolute;
+                    right: 300px;
+                }
+            }
+        }
+    }
+
+    margin-bottom: 100px;
+}
+
+footer {
+    margin-top: 100px;
+    padding: 100px;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+
+    .s1 {
+        align-self: center;
+        width: 25%;
+
+        p {
+            @include txt(20px, gray, 0px, 20px, none);
+        }
+
+        article{
+            display: flex;
+            gap: 20px;
+        }
+    }
+    .s2, .s3, .s4{
+        h2{
+            @include txt(35px, black, 0px, 20px, none);
+        }
+        p {
+
+            @include txt(20px, black, 0px, 20px, none);
+
+        }
+    }
+}

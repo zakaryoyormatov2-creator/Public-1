@@ -1,0 +1,346 @@
+* {
+    margin: 0;
+}
+
+@mixin txts($c, $fs, $ff, $lh, $ls) {
+    color: $c;
+    font-size: $fs;
+    font-family: $ff;
+    line-height: $lh;
+    letter-spacing: $ls;
+}
+
+@mixin btn($btnc, $btnbc, $b, $br, $bfs, $padd) {
+    color: $btnc;
+    background-color: $btnbc;
+    border: $b;
+    border-radius: $br;
+    font-size: $bfs;
+    padding: $padd;
+}
+
+@mixin flexdivs($fd, $fwr, $jc, $ali, $gap, $padd) {
+    display: flex;
+    flex-direction: $fd;
+    flex-wrap: $fwr;
+    justify-content: $jc;
+    align-items: $ali;
+    gap: $gap;
+    padding: $padd;
+}
+
+header {
+    width: 80%;
+    margin: auto;
+    @include flexdivs(row, nowrap, space-between, center, 0px, 30px 0px);
+
+    h3 {
+        @include txts(#0e1734, 25px, sans-serif, 0px, 1px);
+    }
+
+    section {
+        @include flexdivs(row, nowrap, space-between, center, 20px, 0px);
+    }
+
+    button {
+        @include btn(white, #0e1734, none, 5px, 18px, 10px 30px);
+    }
+}
+
+main {
+    width: 80%;
+    margin: auto;
+    padding: 0px 100px;
+    .section-1 {
+        width: 100%;
+        @include flexdivs(row, nowrap, space-between, center, 20px, 50px 0px);
+
+        .article-1 {
+            width: 35%;
+
+            h1 {
+                @include txts(#192252, 50px, sans-serif, none, 1px);
+                margin: 20px 0px;
+            }
+
+            p {
+                @include txts(gray, 18px, sans-serif, none, 1px);
+                margin: 50px 0px;
+                margin-top: 70px;
+            }
+
+            button {
+                @include btn(white, #0e1734, none, 5px, 18px, 10px 30px);
+            }
+        }
+
+        .article-2 {
+            @include flexdivs(row, nowrap, space-between, none, 20px, 0px);
+            width: 50%;
+
+            .img1 {
+                width: 30%;
+                height: 100%;
+            }
+
+            .image1 {
+                margin-top: 100px;
+            }
+        }
+    }
+
+    .section-2 {
+
+        width: 100%;
+        @include flexdivs(row, nowrap, space-between, center, 100px, 100px 0px);
+
+        .img1 {
+            width: 40%;
+        }
+
+        .a1 {
+            width: 45%;
+
+            h2 {
+                @include txts(#192252, 35px, sans-serif, none, 1px);
+                margin: 20px 0px;
+            }
+
+            .p1 {
+                @include txts(gray, 18px, sans-serif, none, 1px);
+                margin: 30px 0px;
+                margin-top: 50px;
+            }
+
+            p {
+                @include txts(gray, 18px, sans-serif, none, 1px);
+                margin: 30px 0px;
+                margin-bottom: 50px;
+            }
+
+            button {
+                @include btn(white, #0e1734, none, 5px, 18px, 10px 30px);
+            }
+        }
+    }
+
+    .section-3 {
+
+        width: 100%;
+        @include flexdivs(row, nowrap, space-between, center, 100px, 0px 0px);
+
+        .a1 {
+            width: 65%;
+
+            h2 {
+                @include txts(#192252, 35px, sans-serif, none, 1px);
+                margin: 20px 0px;
+            }
+
+            .p1 {
+                @include txts(gray, 18px, sans-serif, none, 1px);
+                margin: 30px 0px;
+                margin-top: 50px;
+            }
+        }
+
+        .img1 {
+            width: 35%;
+        }
+    }
+
+    .section-4 {
+
+        width: 100%;
+        @include flexdivs(row, nowrap, space-between, center, 100px, 0px 0px);
+
+        .img1 {
+            width: 35%;
+        }
+
+        .a1 {
+            width: 65%;
+
+            h2 {
+                @include txts(#192252, 35px, sans-serif, none, 1px);
+                margin: 20px 0px;
+            }
+
+            .p1 {
+                @include txts(gray, 18px, sans-serif, none, 1px);
+                margin: 30px 0px;
+                margin-top: 50px;
+            }
+        }
+    }
+
+    .section-5 {
+        width: 100%;
+        @include flexdivs(column, nowrap, space-between, center, 100px, 30px 0px);
+        margin-top: 100px;
+
+        .a1 {
+            width: 50%;
+            margin: auto;
+            text-align: center;
+
+            h2 {
+                @include txts(#192252, 35px, sans-serif, none, 1px);
+                margin: 20px 0px;
+            }
+
+            .p1 {
+                @include txts(gray, 18px, sans-serif, none, 1px);
+                margin: 30px 0px;
+                margin-top: 50px;
+            }
+
+            button {
+                @include btn(white, #0e1734, none, 5px, 18px, 10px 30px);
+            }
+        }
+
+        .a2 {
+            width: 100%;
+            @include flexdivs(row, nowrap, space-between, center, 0px, 30px 0px);
+
+            .top {
+                width: 32%;
+
+                img {
+                    width: 100%;
+                }
+
+                h3 {
+                    @include txts(black, 25px, sans-serif, none, 1px);
+                    margin: 20px 0px;
+                }
+
+                p {
+                    @include txts(gray, 18px, sans-serif, none, 1px);
+                    margin: 30px 0px;
+                    margin-top: 50px;
+                }
+
+                button {
+                    @include btn(#424f7b, none, none, 5px, 18px, 10px 0px);
+                }
+            }
+        }
+    }
+
+    .section-6 {
+        @include flexdivs(row, nowrap, space-between, center, 0px, 30px 0px);
+
+        .a1 {
+            width: 40%;
+
+            .p2 {
+                @include txts(#424f7b, 16px, sans-serif, none, 1px);
+            }
+
+            h2 {
+                @include txts(#192252, 35px, sans-serif, none, 1px);
+                margin: 20px 0px;
+            }
+
+            .p1 {
+                @include txts(gray, 18px, sans-serif, none, 1px);
+                margin: 30px 0px;
+                margin-top: 50px;
+            }
+
+            .top {
+                @include flexdivs(row, nowrap, start, center, 20px, 30px 0px);
+
+                .btn {
+                    @include btn(white, #0e1734, none, 5px, 18px, 10px 30px);
+                }
+
+                .btn1 {
+                    @include btn(#424f7b, none, none, 5px, 18px, 10px 0px);
+                }
+            }
+        }
+
+        .a2 {
+            width: 50%;
+
+            .top1,
+            .top3,
+            .into {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .top {
+                margin: 20px 0px;
+                padding: 20px;
+                box-shadow: 0px 0px 7px 5px lightgray;
+
+                h3 {
+                    @include txts(#192252, 25px, sans-serif, none, 1px);
+                    margin: 20px 0px;
+                }
+
+                .p2 {
+                    padding: 10px 15px;
+                    border-radius: 50%;
+                    background-color: #ffece2;
+                }
+
+                .p1 {
+                    @include txts(gray, 18px, sans-serif, none, 1px);
+                    margin: 30px 0px;
+                    margin-top: 20px;
+                }
+
+                .p3 {
+                    padding: 10px 15px;
+                    border-radius: 50%;
+                    background-color: #ff620a;
+                }
+            }
+        }
+
+    }
+
+    .section-7 {
+        .a1 {
+            width: 50%;
+            margin: auto;
+            text-align: center;
+
+            h2 {
+                @include txts(#192252, 35px, sans-serif, none, 1px);
+                margin: 20px 0px;
+            }
+
+            img {
+                margin: 30px;
+            }
+
+            .p1 {
+                @include txts(gray, 18px, sans-serif, none, 1px);
+                margin: 30px 0px;
+                margin-top: 50px;
+            }
+
+            .p2 {
+                @include txts(#192252, 18px, sans-serif, none, 1px);
+            }
+        }
+    }
+
+
+}
+
+footer {
+    background-color: #0b265a;
+    width: 80%;
+    margin: auto;
+    padding: 0px 100px;
+    color: white;
+    @include flexdivs(row, nowrap, space-between, center, 20px, 50px 0px);
+}

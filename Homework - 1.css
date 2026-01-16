@@ -1,0 +1,448 @@
+* {
+  margin: 0;
+}
+
+header {
+  width: 80%;
+  margin: auto;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0px;
+  padding: 30px 0px;
+}
+header h3 {
+  color: #0e1734;
+  font-size: 25px;
+  font-family: sans-serif;
+  line-height: 0px;
+  letter-spacing: 1px;
+}
+header section {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 0px;
+}
+header button {
+  color: white;
+  background-color: #0e1734;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  padding: 10px 30px;
+}
+
+main {
+  width: 80%;
+  margin: auto;
+  padding: 0px 100px;
+}
+main .section-1 {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 50px 0px;
+}
+main .section-1 .article-1 {
+  width: 35%;
+}
+main .section-1 .article-1 h1 {
+  color: #192252;
+  font-size: 50px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 20px 0px;
+}
+main .section-1 .article-1 p {
+  color: gray;
+  font-size: 18px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 50px 0px;
+  margin-top: 70px;
+}
+main .section-1 .article-1 button {
+  color: white;
+  background-color: #0e1734;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  padding: 10px 30px;
+}
+main .section-1 .article-2 {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: none;
+  gap: 20px;
+  padding: 0px;
+  width: 50%;
+}
+main .section-1 .article-2 .img1 {
+  width: 30%;
+  height: 100%;
+}
+main .section-1 .article-2 .image1 {
+  margin-top: 100px;
+}
+main .section-2 {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 100px;
+  padding: 100px 0px;
+}
+main .section-2 .img1 {
+  width: 40%;
+}
+main .section-2 .a1 {
+  width: 45%;
+}
+main .section-2 .a1 h2 {
+  color: #192252;
+  font-size: 35px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 20px 0px;
+}
+main .section-2 .a1 .p1 {
+  color: gray;
+  font-size: 18px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 30px 0px;
+  margin-top: 50px;
+}
+main .section-2 .a1 p {
+  color: gray;
+  font-size: 18px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 30px 0px;
+  margin-bottom: 50px;
+}
+main .section-2 .a1 button {
+  color: white;
+  background-color: #0e1734;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  padding: 10px 30px;
+}
+main .section-3 {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 100px;
+  padding: 0px 0px;
+}
+main .section-3 .a1 {
+  width: 65%;
+}
+main .section-3 .a1 h2 {
+  color: #192252;
+  font-size: 35px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 20px 0px;
+}
+main .section-3 .a1 .p1 {
+  color: gray;
+  font-size: 18px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 30px 0px;
+  margin-top: 50px;
+}
+main .section-3 .img1 {
+  width: 35%;
+}
+main .section-4 {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 100px;
+  padding: 0px 0px;
+}
+main .section-4 .img1 {
+  width: 35%;
+}
+main .section-4 .a1 {
+  width: 65%;
+}
+main .section-4 .a1 h2 {
+  color: #192252;
+  font-size: 35px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 20px 0px;
+}
+main .section-4 .a1 .p1 {
+  color: gray;
+  font-size: 18px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 30px 0px;
+  margin-top: 50px;
+}
+main .section-5 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 100px;
+  padding: 30px 0px;
+  margin-top: 100px;
+}
+main .section-5 .a1 {
+  width: 50%;
+  margin: auto;
+  text-align: center;
+}
+main .section-5 .a1 h2 {
+  color: #192252;
+  font-size: 35px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 20px 0px;
+}
+main .section-5 .a1 .p1 {
+  color: gray;
+  font-size: 18px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 30px 0px;
+  margin-top: 50px;
+}
+main .section-5 .a1 button {
+  color: white;
+  background-color: #0e1734;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  padding: 10px 30px;
+}
+main .section-5 .a2 {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0px;
+  padding: 30px 0px;
+}
+main .section-5 .a2 .top {
+  width: 32%;
+}
+main .section-5 .a2 .top img {
+  width: 100%;
+}
+main .section-5 .a2 .top h3 {
+  color: black;
+  font-size: 25px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 20px 0px;
+}
+main .section-5 .a2 .top p {
+  color: gray;
+  font-size: 18px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 30px 0px;
+  margin-top: 50px;
+}
+main .section-5 .a2 .top button {
+  color: #424f7b;
+  background-color: none;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  padding: 10px 0px;
+}
+main .section-6 {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0px;
+  padding: 30px 0px;
+}
+main .section-6 .a1 {
+  width: 40%;
+}
+main .section-6 .a1 .p2 {
+  color: #424f7b;
+  font-size: 16px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+}
+main .section-6 .a1 h2 {
+  color: #192252;
+  font-size: 35px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 20px 0px;
+}
+main .section-6 .a1 .p1 {
+  color: gray;
+  font-size: 18px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 30px 0px;
+  margin-top: 50px;
+}
+main .section-6 .a1 .top {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: start;
+  align-items: center;
+  gap: 20px;
+  padding: 30px 0px;
+}
+main .section-6 .a1 .top .btn {
+  color: white;
+  background-color: #0e1734;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  padding: 10px 30px;
+}
+main .section-6 .a1 .top .btn1 {
+  color: #424f7b;
+  background-color: none;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  padding: 10px 0px;
+}
+main .section-6 .a2 {
+  width: 50%;
+}
+main .section-6 .a2 .top1,
+main .section-6 .a2 .top3,
+main .section-6 .a2 .into {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .section-6 .a2 .top {
+  margin: 20px 0px;
+  padding: 20px;
+  box-shadow: 0px 0px 7px 5px lightgray;
+}
+main .section-6 .a2 .top h3 {
+  color: #192252;
+  font-size: 25px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 20px 0px;
+}
+main .section-6 .a2 .top .p2 {
+  padding: 10px 15px;
+  border-radius: 50%;
+  background-color: #ffece2;
+}
+main .section-6 .a2 .top .p1 {
+  color: gray;
+  font-size: 18px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 30px 0px;
+  margin-top: 20px;
+}
+main .section-6 .a2 .top .p3 {
+  padding: 10px 15px;
+  border-radius: 50%;
+  background-color: #ff620a;
+}
+main .section-7 .a1 {
+  width: 50%;
+  margin: auto;
+  text-align: center;
+}
+main .section-7 .a1 h2 {
+  color: #192252;
+  font-size: 35px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 20px 0px;
+}
+main .section-7 .a1 img {
+  margin: 30px;
+}
+main .section-7 .a1 .p1 {
+  color: gray;
+  font-size: 18px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+  margin: 30px 0px;
+  margin-top: 50px;
+}
+main .section-7 .a1 .p2 {
+  color: #192252;
+  font-size: 18px;
+  font-family: sans-serif;
+  line-height: none;
+  letter-spacing: 1px;
+}
+
+footer {
+  background-color: #0b265a;
+  width: 80%;
+  margin: auto;
+  padding: 0px 100px;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 50px 0px;
+}/*# sourceMappingURL=Homework - 1.css.map */
